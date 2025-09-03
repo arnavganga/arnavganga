@@ -41,8 +41,8 @@
 ---
 
 ## 📫 Let’s Connect
-- [LinkedIn](https://www.linkedin.com/) _(add your profile link)_  
-- [Email](mailto:your.email@example.com)  
+- [LinkedIn](https://www.linkedin.com/arnavganga)
+- [Email](arnavanga@gmail.com)
 
 ---
 

@@ -41,8 +41,8 @@
 ---
 
 ## 📫 Let’s Connect
-- [LinkedIn](https://www.linkedin.com/arnavganga)
-- [Email](arnavanga@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/arnavganga)
+- [Email](arnavganga@gmail.com)
 
 ---
 

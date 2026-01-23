@@ -1,49 +1,62 @@
-# Hi, I'm Arnav 👋  
+<div align="center">
 
-🎓 **Undergraduate @ Georgia Tech** (CS: Intelligence + Info Internetworks, GPA 4.0)  
-💻 **Aspiring SWE / ML Engineer** | Full-stack + ML Research + AI product prototyping  
-🚀 Passionate about **AI/ML, time-series forecasting, and building impactful apps**
+# Hey, I'm Arnav Ganga
 
----
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=701FF7&center=true&width=435&lines=Computer+Science+%40+GT;Machine+Learning+Engineer;Backend+Developer)](https://git.io/typing-svg)
 
-## 🔬 Previous Experience
-- **Undergrad Research Assistant @ Georgia Tech** 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ArnavGanga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arnavganga)
 
-- **AI/ML Dev Intern @ datanitiv**
+</div>
 
 ---
 
-## 📂 Projects
-- **SimplyCare (Telehealth MVP)** · Next.js, Node/Express, MySQL, AWS  
-  WebRTC doctor-patient consults with JWT auth & RBAC  
-  Integrated Gemini 1.5 Flash to generate SOAP-style summaries on de-identified text  
+## About Me
 
-- **Premier League Predictor** · Python, scikit-learn  
-  Engineered 10k+ match dataset with ELO + form features  
-  RandomForest model achieved **AUC 0.78** on holdout season  
+I'm a BS/MS Computer Science student at the Georgia Institute of Technology, interested in **AI/ML** and **backend development**!
 
----
-
-## 🛠️ Skills
-- **Languages:** Python, Java, TypeScript/JavaScript, SQL (Postgres/MySQL), C/C++  
-- **ML/DS:** PyTorch, scikit-learn, pandas, NumPy, Matplotlib  
-- **Web Dev:** FastAPI, Express.js, React/Next.js  
-- **Tools:** Docker, Git, Postman  
-- **Cloud:** AWS (S3/EC2/IAM/KMS), Azure Blob  
+- Specializing in Intelligence & Information Internetworks
+- Previous AI/ML Engineering Intern @ datanitiv and ML Research Assistant @ GT
+- Currently building end-to-end ML workflows for soccer formation analysis
+- Learning about cloud deployment and CI/CD pipelines
 
 ---
 
-## 📈 What I'm Excited About
-- Applying **ML to real-world systems** (forecasting, healthcare, sports analytics)  
-- Exploring **LLM tooling** and **efficient fine-tuning (LoRA, adapters)**  
-- Building **scalable full-stack apps** with real users  
+## Tech Stack
+
+<div align="center">
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+### Languages
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Libraries
+[![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](#)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
+[![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#)
+[![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)](#)
+
+### Tools & Databases
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)](#)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
+[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
 
 ---
 
-## 📫 Let’s Connect
-- [LinkedIn](https://www.linkedin.com/in/arnavganga)
-- [Email](arnavganga@gmail.com)
+### Let's Connect!
 
----
+I'm always interested in working on **AI projects**!
 
-⭐️ *Always open to collaborations, research, and internship opportunities in SWE/ML!*
+[![Email](https://img.shields.io/badge/Get_in_Touch-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavganga@gmail.com)
+
+</div>

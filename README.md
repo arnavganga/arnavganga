@@ -15,9 +15,7 @@
 I'm a BS/MS Computer Science student at the Georgia Institute of Technology, interested in **AI/ML** and **backend development**!
 
 - Specializing in Intelligence & Information Internetworks
-- Previous AI/ML Engineering Intern @ datanitiv and ML Research Assistant @ GT
-- Currently building end-to-end ML workflows for soccer formation analysis
-- Learning about cloud deployment and CI/CD pipelines
+- Previous SDE Intern @ AWS and ML Research Assistant @ GT
 
 ---
 
